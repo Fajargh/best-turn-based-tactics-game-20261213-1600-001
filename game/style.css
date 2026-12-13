@@ -1,0 +1,30 @@
+/* Emberfall Tactics page shell: dark vale backdrop, centred 1280x800 canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: radial-gradient(1100px 620px at 50% 18%, #3a1e40 0%, #1c1029 55%, #100a18 100%);
+  color: #e8ddf2;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#wrap { width: min(1280px, 100vw); padding: 10px; }
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 190, 100, 0.25);
+  background: #171021;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#foot {
+  margin: 8px 2px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #b7a3cc;
+}
